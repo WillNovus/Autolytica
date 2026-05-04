@@ -1,0 +1,70 @@
+export const COUNTRIES = [
+  { label: "🇺🇸 US", value: "US" },
+  { label: "🇬🇧 GB", value: "GB" },
+  { label: "🇩🇪 DE", value: "DE" },
+  { label: "🇫🇷 FR", value: "FR" },
+  { label: "🇯🇵 JP", value: "JP" },
+  { label: "🇨🇳 CN", value: "CN" },
+  { label: "🇮🇳 IN", value: "IN" },
+  { label: "🇧🇷 BR", value: "BR" },
+  { label: "🇦🇺 AU", value: "AU" },
+  { label: "🇨🇦 CA", value: "CA" },
+  { label: "🇨🇭 CH", value: "CH" },
+  { label: "🇸🇬 SG", value: "SG" },
+  { label: "🇭🇰 HK", value: "HK" },
+  { label: "🇳🇱 NL", value: "NL" },
+  { label: "🇮🇪 IE", value: "IE" },
+  { label: "🇱🇺 LU", value: "LU" },
+  { label: "⚠️ RU — Russia", value: "RU" },
+  { label: "⚠️ IR — Iran", value: "IR" },
+  { label: "⚠️ KP — North Korea", value: "KP" },
+  { label: "⚠️ SY — Syria", value: "SY" },
+  { label: "⚠️ CU — Cuba", value: "CU" },
+  { label: "⚠️ MM — Myanmar", value: "MM" },
+  { label: "🏝️ KY — Cayman Islands", value: "KY" },
+  { label: "🏝️ VG — British Virgin Islands", value: "VG" },
+  { label: "🏝️ BM — Bermuda", value: "BM" },
+  { label: "🏝️ PA — Panama", value: "PA" },
+  { label: "🏝️ MT — Malta", value: "MT" },
+  { label: "🏝️ AE — UAE", value: "AE" },
+];
+
+export const ASSET_TYPES = ["FIAT", "CRYPTO", "SECURITIES", "REAL_ESTATE"];
+
+export const EXAMPLE_QUESTIONS = [
+  "Show all transactions flagged for structuring in the last 30 days",
+  "Which customers have the highest average risk scores?",
+  "Show all SAR-filed cases involving PEP customers",
+  "What is the transaction volume from high-risk countries this month?",
+  "Find customers with multiple transactions in a single day totalling over $10,000",
+  "Show all crypto transactions with sanctions hits in the last 90 days",
+  "What are the top origin-to-destination corridors for high-risk transactions?",
+  "Show cases pending human review ordered by risk score",
+  "How many cases were filed as SARs versus sent for human review last week?",
+];
+
+export const DEMO_HIGH_RISK = {
+  amount: 95000,
+  asset_type: "CRYPTO",
+  origin_country: "RU",
+  destination_country: "KY",
+  parties: "narcotics_cartel_xyz, shell_co_ltd",
+  documents: "invoice_001.pdf",
+  mixer_used: true,
+  wallet_age_days: 3,
+  customer_name: "offshore_minister_holdings",
+  account_age_days: 14,
+};
+
+export const DEMO_STANDARD = {
+  amount: 5000,
+  asset_type: "FIAT",
+  origin_country: "US",
+  destination_country: "GB",
+  parties: "acme_corp",
+  documents: "",
+  mixer_used: false,
+  wallet_age_days: 365,
+  customer_name: "john_smith_enterprises",
+  account_age_days: 730,
+};
