@@ -162,12 +162,12 @@ The new web interface (`http://localhost:3000`) is built with Next.js and uses Z
 ### 1. Screen Transaction
 A beautiful two-column layout. Submit a transaction through the AML pipeline and watch real-time risk scoring, decision paths, tag clouds, and corroborated SAR evidence. 
 
-![Screen Transaction](AMLScreen.gif)
+![Screen Transaction](web/gifs/AMLScreen.gif)
 
 ### 2. SQL Investigation
 The natural language querying interface. Ask questions like *"Show me all transactions involving crypto mixers over the last 90 days."* Returns syntax-highlighted SQL, the planner's logical reasoning, execution metadata, and interactive data tables.
 
-![SQL Investigation](SQLInvestigation.gif)
+![SQL Investigation](web/gifs/SQLInvestigation.gif)
 
 ### 3. Full Analysis
 Run both pipelines sequentially. Screen a transaction, store it, and immediately run a follow-up SQL investigation on the newly updated database state.
@@ -175,7 +175,7 @@ Run both pipelines sequentially. Screen a transaction, store it, and immediately
 ### 4. Case History
 View all historically persisted transactions and SARs directly from the SQLite database.
 
-![Case History](CaseHistory.gif)
+![Case History](web/gifs/CaseHistory.gif)
 
 ---
 
