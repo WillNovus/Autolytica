@@ -1,0 +1,46 @@
+[project]
+name = "autolytica"
+version = "0.1.0"
+description = "AML-SQL Intelligence Layer — LangGraph-orchestrated financial crime detection with natural language investigation"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    # LangGraph orchestration
+    "langgraph>=0.2.0",
+    "langchain>=0.3.0",
+    "langchain-core>=0.3.0",
+    # LLM provider — DeepSeek via OpenAI-compatible API
+    "langchain-openai>=0.2.0",
+    # Embeddings — Gemini via Google Generative AI
+    "langchain-google-genai>=2.0.0",
+    # Database utilities
+    "langchain-community>=0.3.0",
+    "sqlalchemy>=2.0.0",
+    "sqlglot>=20.0.0",
+    # Vector store + embeddings
+    "langchain-chroma>=0.1.4",
+    "chromadb>=0.5.0",
+    # Semantic cache
+    "diskcache>=5.6.3",
+    "numpy>=1.26.0",
+    # Config + validation
+    "pydantic>=2.5.0",
+    "pydantic-settings>=2.0.0",
+    # Logging
+    "loguru>=0.7.0",
+    # API server
+    "fastapi>=0.109.0",
+    "uvicorn>=0.27.0",
+    # Data utilities
+    "pandas>=2.1.0",
+    "openpyxl>=3.1.0",
+    # UI
+    "gradio>=4.44.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["autolytica"]
